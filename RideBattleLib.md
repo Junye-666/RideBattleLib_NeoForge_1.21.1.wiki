@@ -1,1 +1,1 @@
-Welcome to the RideBattleLib_NeoForge_1.21.1 wiki!
+欢迎来到 匆☆忙☆撰☆写 的RideBattle Lib GitHub Wiki主页！
