@@ -9,6 +9,6 @@
 - 💬 [示例代码](链接) — 可直接运行的示例
 
 ## 获取帮助
-- GitHub Issues
-- B站评论区 / 私信
-- [Discord] (https://discord.gg/JJz8fNhFm)
+- [GitHub Issues](https://github.com/Junye-666/RideBattleLib_NeoForge_1.21.1/issues)
+- [B站评论区 / 私信](https://space.bilibili.com/1300956011?spm_id_from=333.1369.0.0)
+- [Discord](https://discord.gg/JJz8fNhFm)
