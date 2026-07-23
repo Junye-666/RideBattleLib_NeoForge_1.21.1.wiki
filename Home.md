@@ -11,4 +11,4 @@
 ## 获取帮助
 - GitHub Issues
 - B站评论区 / 私信
-- Discord（如有）
+- [Discord] (https://discord.gg/JJz8fNhFm)
