@@ -1,5 +1,3 @@
-# RideBattleLib Wiki
-
 ## 欢迎
 [简述 + 特性列表 + 适用版本]
 
