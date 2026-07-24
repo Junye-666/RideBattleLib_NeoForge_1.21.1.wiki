@@ -7,5 +7,14 @@
   - [核心概念速览](https://github.com/Junye-666/RideBattleLib_NeoForge_1.21.1/wiki/核心概念速览)
   - [API 基础操作](https://github.com/Junye-666/RideBattleLib_NeoForge_1.21.1/wiki/API基础操作)
   - [事件系统入门](https://github.com/Junye-666/RideBattleLib_NeoForge_1.21.1/wiki/事件系统入门)
+  - [技能系统入门](https://github.com/Junye-666/RideBattleLib_NeoForge_1.21.1/wiki/技能系统入门)
 - 进阶篇
-  - 
+  - [构建器模式深入](https://github.com/Junye-666/RideBattleLib_NeoForge_1.21.1/wiki/构建器模式深入)
+  - [原生分离式构建](https://github.com/Junye-666/RideBattleLib_NeoForge_1.21.1/wiki/原生分离式构建)
+  - [动态形态系统](https://github.com/Junye-666/RideBattleLib_NeoForge_1.21.1/wiki/动态形态系统)
+  - [自定义策略](https://github.com/Junye-666/RideBattleLib_NeoForge_1.21.1/wiki/自定义策略)
+  - [技能系统进阶](https://github.com/Junye-666/RideBattleLib_NeoForge_1.21.1/wiki/技能系统进阶)
+- 杂项
+  - [注意事项](https://github.com/Junye-666/RideBattleLib_NeoForge_1.21.1/wiki/注意事项)
+  - [常见问题](https://github.com/Junye-666/RideBattleLib_NeoForge_1.21.1/wiki/常见问题)
+  - [贡献指南与许可](https://github.com/Junye-666/RideBattleLib_NeoForge_1.21.1/wiki/贡献指南与许可)
