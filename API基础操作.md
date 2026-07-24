@@ -38,7 +38,7 @@ RideBattleAPI.switchForm(player, formId);
 完成变身。配合 setShouldPause(true) 使用，用于动画播放完成后调用。
 
 ```java
-// 在监听 HenshinPauseEvent 或定时任务中调用
+// 在监听 HenshinPauseEvent / HenshinEvent.Pre 或定时任务中调用
 RideBattleAPI.scheduleSeconds(2.0f, () -> {
     RideBattleAPI.completeHenshin(player);
 });
