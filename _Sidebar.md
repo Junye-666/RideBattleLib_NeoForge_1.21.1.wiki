@@ -1,4 +1,4 @@
-# Table of contents
+# 内容页
 - [主页](https://github.com/Junye-666/RideBattleLib_NeoForge_1.21.1/wiki)
 - 基础篇
   - [安装与配置](https://github.com/Junye-666/RideBattleLib_NeoForge_1.21.1/wiki/安装与配置)
