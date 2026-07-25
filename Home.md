@@ -37,7 +37,7 @@
 ## 版权声明
 项目 | 版权方
 -- | --
-RideBattleLib | © 2025 JPigeon (MIT License)
+RideBattleLib | © 2025 JThePigeon (MIT License)
 Minecraft | © Mojang Studios
 NeoForge | © NeoForge Team
 假面骑士系列 | © 东映株式会社
