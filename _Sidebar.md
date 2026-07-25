@@ -16,4 +16,3 @@
 - 杂项
   - [注意事项](https://github.com/Junye-666/RideBattleLib_NeoForge_1.21.1/wiki/注意事项)
   - [常见问题](https://github.com/Junye-666/RideBattleLib_NeoForge_1.21.1/wiki/常见问题)
-  - [贡献指南与许可](https://github.com/Junye-666/RideBattleLib_NeoForge_1.21.1/wiki/贡献指南与许可)
