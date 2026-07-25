@@ -24,3 +24,22 @@
 
 ## 开源协议
 本项目采用 MIT 许可证，允许自由使用、修改、分发，无需支付任何费用。仅需保留原始版权声明。
+
+## 鸣谢请求
+虽然 MIT 许可证不强制要求，但希望你在以下位置提及 RideBattleLib：
+
+模组的 README.md 或 Credits 页面
+
+模组的 B站/视频介绍中
+
+十分感谢！
+
+## 版权声明
+项目 | 版权方
+-- | --
+RideBattleLib | © 2025 JPigeon (MIT License)
+Minecraft | © Mojang Studios
+NeoForge | © NeoForge Team
+假面骑士系列 | © 东映株式会社
+
+本模组及其延申模组因版权原因不应以任何方式通过模组本身盈利，如有违反，后果自负
