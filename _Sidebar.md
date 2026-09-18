@@ -7,6 +7,8 @@
   - [API 基础操作](https://github.com/Junye-666/RideBattleLib_NeoForge_1.21.1/wiki/API基础操作)
   - [事件系统入门](https://github.com/Junye-666/RideBattleLib_NeoForge_1.21.1/wiki/事件系统入门)
   - [技能系统入门](https://github.com/Junye-666/RideBattleLib_NeoForge_1.21.1/wiki/技能系统入门)
+  - [事件辅助系统](https://github.com/Junye-666/RideBattleLib_NeoForge_1.21.1/wiki/事件辅助系统)
+  - [注册辅助系统](https://github.com/Junye-666/RideBattleLib_NeoForge_1.21.1/wiki/注册辅助系统)
 - 进阶篇
   - [构建器模式深入](https://github.com/Junye-666/RideBattleLib_NeoForge_1.21.1/wiki/构建器模式深入)
   - [原生构建及系统进阶](https://github.com/Junye-666/RideBattleLib_NeoForge_1.21.1/wiki/原生构建及系统进阶)
