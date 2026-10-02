@@ -14,7 +14,7 @@
 
 - **进阶篇**
   - [构建器模式深入](https://github.com/Junye-666/RideBattleLib_NeoForge_1.21.1/wiki/构建器模式深入)
-  - [原生构建及系统进阶](https://github.com/Junye-666/RideBattleLib_NeoForge_1.21.1/wiki/原生构建及系统进阶)
+  - [原生构建与系统进阶](https://github.com/Junye-666/RideBattleLib_NeoForge_1.21.1/wiki/原生构建与系统进阶)
   - [动态形态系统](https://github.com/Junye-666/RideBattleLib_NeoForge_1.21.1/wiki/动态形态系统)
   - [自定义策略](https://github.com/Junye-666/RideBattleLib_NeoForge_1.21.1/wiki/自定义策略)
   - [事件系统进阶](https://github.com/Junye-666/RideBattleLib_NeoForge_1.21.1/wiki/事件系统进阶)
