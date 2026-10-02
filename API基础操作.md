@@ -139,7 +139,7 @@ RideBattleAPI.scheduleTicks(40, () -> {
     // 2 秒后执行
 });
 
-RideBattleAPI.scheduleSeconds(3.5f, () -> {
+RideBattleAPI.scheduleSeconds(3.5f, () -> { // 3.5 秒后执行
     RideBattleAPI.completeHenshin(player);
 });
 
