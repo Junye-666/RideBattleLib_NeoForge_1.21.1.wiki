@@ -93,6 +93,13 @@ IRiderPack 注册
 自定义策略
 ```
 
+## 相关链接
+- 🎬 [B站系列教程](https://www.bilibili.com/video/BV1vwYFzoE2p/?share_source=copy_web&vd_source=c89c5c887978cfd3d517103b4eaa0526)
+- 💬 [示例代码](https://github.com/Junye-666/RideBattleLib_NeoForge_1.21.1/tree/master/src/main/java/com/jpigeon/ridebattlelib/common/api/example)
+- ℹ [GitHub Issues](https://github.com/Junye-666/RideBattleLib_NeoForge_1.21.1/issues)
+- 💬 [B站评论区 / 私信](https://space.bilibili.com/1300956011?spm_id_from=333.1369.0.0)
+- 👾 [Discord](https://discord.gg/JJz8fNhFm)
+
 ## 开源协议
 
 RideBattleLib 使用 MIT License。
