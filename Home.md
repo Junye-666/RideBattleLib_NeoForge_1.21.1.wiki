@@ -7,8 +7,6 @@
 
 RideBattleLib（RBL）对标“电子 CSM”的定义：它不是单一骑士模组，而是一套可复用的骑士系统 API。你可以通过 `RiderBuilder`、`FormBuilder`、`DynamicMappingBuilder`、`IRiderPack`、服务端/客户端分发系统，快速构建属于自己的骑士模组。
 
----
-
 ## 前言
 
 此文档预设你已理解：
@@ -30,8 +28,6 @@ RideBattleLib（RBL）对标“电子 CSM”的定义：它不是单一骑士模
 
 > 本文档主要针对 **MC 1.21.1 + NeoForge 21.1.xx + RideBattleLib 1.3.3** 编写。
 
----
-
 ## 1.3.3 文档重构要点
 
 相比旧版文档，1.3.3 推荐优先使用以下系统：
@@ -52,8 +48,6 @@ RideBattleLib（RBL）对标“电子 CSM”的定义：它不是单一骑士模
 - `FormBuilder.attribute(Attributes.MAX_HEALTH.location(), ...)` 应改为 `FormBuilder.attribute(Attributes.MAX_HEALTH, ...)`。
 - 客户端事件不再推荐依赖旧式 `ClientRiderEvents`，请优先使用 `IRiderClientHandler` 分发系统。
 - `IRiderClientHandler` 的驱动器变化方法为 `onDriverItemInserted` / `onDriverItemExtracted`。
-
----
 
 ## 推荐阅读顺序
 
